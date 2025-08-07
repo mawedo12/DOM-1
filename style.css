@@ -1,0 +1,15 @@
+body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f3f4f6;
+    }
+    .heart-icon {
+      color: #9ca3af; /* Default gray color */
+      cursor: pointer;
+      transition: color 0.2s ease-in-out;
+    }
+    .heart-icon.liked {
+      color: #ef4444; /* Red color when liked */
+    }
+    .item-card {
+      transition: all 0.3s ease-in-out;
+    }

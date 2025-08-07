@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart</title>
+  <!-- Tailwind CSS CDN for styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Inter font from Google Fonts -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    
+  </style>
+</head>
+<body class="p-4 sm:p-8">
+
+  <!-- Main Shopping Cart Container -->
+  <div class="max-w-5xl mx-auto bg-white p-6 md:p-8 rounded-2xl shadow-xl">
+    <h1 class="text-3xl font-bold mb-8 text-gray-800 border-b pb-4">Shopping Cart</h1>
+
+    <!-- Cart Items Container -->
+    <div id="cart-items" class="space-y-6">
+      
+      <!-- Sample Item 1 -->
+      <div class="item-card flex flex-col md:flex-row items-center border border-gray-200 rounded-lg p-4 transition-all duration-300">
+        <img src="https://ng.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/43/6436912/1.jpg?4513" alt="Product Image" class="w-24 h-24 object-cover rounded-lg mr-0 md:mr-6 mb-4 md:mb-0">
+        <div class="flex-grow text-center md:text-left">
+          <h2 class="text-lg font-semibold text-gray-900">Stylish Black T-shirt</h2>
+          <p class="text-gray-600">Price: <span class="item-price" data-price="25.00">25,000</span> ₦</p>
+        </div>
+        <div class="flex items-center space-x-2 my-4 md:my-0 md:ml-auto">
+          <button class="quantity-btn minus-btn w-8 h-8 bg-gray-200 hover:bg-gray-300 text-gray-800 rounded-full flex items-center justify-center font-bold text-xl">-</button>
+          <span class="quantity-value w-12 text-center text-lg font-medium text-gray-800" data-quantity="1">1</span>
+          <button class="quantity-btn plus-btn w-8 h-8 bg-gray-200 hover:bg-gray-300 text-gray-800 rounded-full flex items-center justify-center font-bold text-xl">+</button>
+        </div>
+        <div class="flex items-center space-x-4 mt-4 md:mt-0 md:ml-6">
+          <span class="font-bold text-gray-900 text-lg md:w-28 text-center md:text-left">Total: <span class="item-total-price">25,000</span> ₦</span>
+          <i class="fa-solid fa-heart text-xl heart-icon hover:text-red-400"></i>
+          <i class="fa-solid fa-trash-can text-xl text-gray-400 hover:text-gray-600 transition-colors duration-200 cursor-pointer delete-btn"></i>
+        </div>
+      </div>
+
+      <!-- Sample Item 2 -->
+      <div class="item-card flex flex-col md:flex-row items-center border border-gray-200 rounded-lg p-4 transition-all duration-300">
+        <img src="https://i.etsystatic.com/34612298/r/il/d10722/3832310320/il_fullxfull.3832310320_7hxt.jpg" alt="Product Image" class="w-24 h-24 object-cover rounded-lg mr-0 md:mr-6 mb-4 md:mb-0">
+        <div class="flex-grow text-center md:text-left">
+          <h2 class="text-lg font-semibold text-gray-900">Designer Jeans</h2>
+          <p class="text-gray-600">Price: <span class="item-price" data-price="75.00">75,000</span> ₦</p>
+        </div>
+        <div class="flex items-center space-x-2 my-4 md:my-0 md:ml-auto">
+          <button class="quantity-btn minus-btn w-8 h-8 bg-gray-200 hover:bg-gray-300 text-gray-800 rounded-full flex items-center justify-center font-bold text-xl">-</button>
+          <span class="quantity-value w-12 text-center text-lg font-medium text-gray-800" data-quantity="2">2</span>
+          <button class="quantity-btn plus-btn w-8 h-8 bg-gray-200 hover:bg-gray-300 text-gray-800 rounded-full flex items-center justify-center font-bold text-xl">+</button>
+        </div>
+        <div class="flex items-center space-x-4 mt-4 md:mt-0 md:ml-6">
+          <span class="font-bold text-gray-900 text-lg md:w-28 text-center md:text-left">Total: <span class="item-total-price">15,000</span>₦ </span>
+          <i class="fa-solid fa-heart text-xl heart-icon hover:text-red-400"></i>
+          <i class="fa-solid fa-trash-can text-xl text-gray-400 hover:text-gray-600 transition-colors duration-200 cursor-pointer delete-btn"></i>
+        </div>
+      </div>
+      
+    </div>
+
+    <!-- Total Price Display -->
+    <div class="flex justify-end mt-8 pt-4 border-t-2 border-gray-200">
+      <span class="text-xl font-bold text-gray-900">Cart Total: <span id="cart-total-price">175,000</span> ₦</span>
+    </div>
+
+  </div>
+
+  <script>
+     </script>
+</body>
+</html>
